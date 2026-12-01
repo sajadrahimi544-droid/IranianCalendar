@@ -21,7 +21,7 @@ fullscreen = 0
 
 android.archs = arm64-v8a
 
-android.minapi = 23
+android.minapi = 24
 
 [buildozer]
 
